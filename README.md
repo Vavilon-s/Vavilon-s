@@ -1,12 +1,12 @@
-<p align="center">
-  <img src="./terminal-banner.jpg" width="740" alt="A faint green cursor on a CRT terminal in a dark room">
-</p>
-
-# Konstantin Meshkov
+# *Hi, I’m Konstantin Meshkov*
 
 I'm an Applied Mathematics and Computer Science student at HSE University. I use Python for coursework and projects, from working with data to building and testing small services.
 
 **Interests** · Machine learning · Artificial intelligence
+
+<p align="center">
+  <img src="./terminal-banner.jpg" width="740" alt="A faint green cursor on a CRT terminal in a dark room">
+</p>
 
 ## Tools I use
 

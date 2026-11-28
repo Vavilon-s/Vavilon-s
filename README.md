@@ -16,7 +16,13 @@ I'm an Applied Mathematics and Computer Science student at HSE University. I use
 
 **Interests** · Machine learning · Artificial intelligence · Algorithms · Data analysis · Backend engineering
 
-## Featured project
+## Featured projects
+
+### E-commerce Traffic Analytics
+
+An interactive e-commerce analytics dashboard with a visit-to-order funnel, channel comparisons, and order reconciliation. The portfolio edition uses synthetic data and includes period filters, source freshness, and CSV export.
+
+[Live demo](https://vavilon-traffic-analytics.kosteii.chatgpt.site) · [Source and setup](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo)
 
 ### [Docker coursework](https://github.com/Vavilon-s/Docker_hw)
 

@@ -20,9 +20,11 @@ I'm an Applied Mathematics and Computer Science student at HSE University. I use
 
 ### E-commerce Traffic Analytics
 
+<img align="right" width="178" height="66" src="./assets/traffic-funnel.png" alt="Conversion funnel from visits to carts and orders">
+
 An interactive e-commerce analytics dashboard with a visit-to-order funnel, channel comparisons, and order reconciliation. The portfolio edition uses synthetic data and includes period filters, source freshness, and CSV export.
 
-[Live demo](https://vavilon-traffic-analytics.kosteii.chatgpt.site) · [Source and setup](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo)
+[Source and setup](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo)
 
 ### [Docker coursework](https://github.com/Vavilon-s/Docker_hw)
 

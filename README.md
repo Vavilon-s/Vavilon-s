@@ -1,4 +1,6 @@
-![A flowing point cloud in cyan and violet on a dark grid](./profile-banner.jpg)
+<p align="center">
+  <img src="./terminal-banner.jpg" width="740" alt="A faint green cursor on a CRT terminal in a dark room">
+</p>
 
 # Konstantin Meshkov
 
@@ -6,16 +8,16 @@ I'm an Applied Mathematics and Computer Science student at HSE University. I use
 
 **Interests** · Machine learning · Artificial intelligence
 
-## 🧰 Tools I use
+## Tools I use
 
-![Python](https://img.shields.io/badge/Python-24375B?style=for-the-badge&logo=python&logoColor=FFE16A)
-![NumPy](https://img.shields.io/badge/NumPy-24375B?style=for-the-badge&logo=numpy&logoColor=A7C7FF)
-![pandas](https://img.shields.io/badge/pandas-24375B?style=for-the-badge&logo=pandas&logoColor=DBC5FF)
-![Docker](https://img.shields.io/badge/Docker-24375B?style=for-the-badge&logo=docker&logoColor=7DD3FC)
-![Git](https://img.shields.io/badge/Git-24375B?style=for-the-badge&logo=git&logoColor=FFA088)
-![Bash](https://img.shields.io/badge/Bash-24375B?style=for-the-badge&logo=gnubash&logoColor=85E2BA)
+![Python](https://img.shields.io/badge/Python-20352A?style=flat-square&logo=python&logoColor=B4CDBA)
+![NumPy](https://img.shields.io/badge/NumPy-20352A?style=flat-square&logo=numpy&logoColor=B4CDBA)
+![pandas](https://img.shields.io/badge/pandas-20352A?style=flat-square&logo=pandas&logoColor=B4CDBA)
+![Docker](https://img.shields.io/badge/Docker-20352A?style=flat-square&logo=docker&logoColor=B4CDBA)
+![Git](https://img.shields.io/badge/Git-20352A?style=flat-square&logo=git&logoColor=B4CDBA)
+![Bash](https://img.shields.io/badge/Bash-20352A?style=flat-square&logo=gnubash&logoColor=B4CDBA)
 
-## 📦 Featured project
+## Featured project
 
 > ### [Docker coursework](https://github.com/Vavilon-s/Docker_hw)
 >

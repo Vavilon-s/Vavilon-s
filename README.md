@@ -12,8 +12,6 @@
   <img src="./assets/terminal-right.png" width="32" height="20" alt="">
 </p>
 
-<img align="right" width="92" height="62" src="./assets/prompt-mark.png" alt="">
-
 I'm an Applied Mathematics and Computer Science student at HSE University. I use Python for coursework and projects, from working with data to building and testing small services.
 
 **Interests** · Machine learning · Artificial intelligence · Algorithms · Data analysis · Backend engineering
@@ -22,7 +20,7 @@ I'm an Applied Mathematics and Computer Science student at HSE University. I use
 
 ### [Docker coursework](https://github.com/Vavilon-s/Docker_hw)
 
-<img align="right" width="108" height="78" src="./assets/service-map.png" alt="">
+<img align="right" width="178" height="64" src="./assets/service-dependencies.png" alt="The Python HTTP service uses SQLite and Redis">
 
 A Python HTTP service packaged with Docker Compose. It uses SQLite for persistence and Redis as a separate service.
 

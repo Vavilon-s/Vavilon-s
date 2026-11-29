@@ -28,6 +28,8 @@ An interactive e-commerce analytics dashboard with a visit-to-order funnel, chan
 
 ### Alfa Assistant
 
+<img align="right" width="178" height="66" src="./assets/alfa-recommendations.png" alt="Neural model connected to ranked course recommendations">
+
 A team project from the Alfa-Bank hackathon. We built a Telegram assistant that uses a language model to recommend courses from a catalog.
 
 ### [Docker coursework](https://github.com/Vavilon-s/Docker_hw)

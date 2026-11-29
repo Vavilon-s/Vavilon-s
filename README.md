@@ -18,13 +18,13 @@ I'm an Applied Mathematics and Computer Science student at HSE University. I use
 
 ## Featured projects
 
-### [E-commerce Traffic Analytics](https://github.com/Vavilon-s/traffic/tree/portfolio-demo)
+### [E-commerce Traffic Analytics](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo)
 
 <img align="right" width="178" height="66" src="./assets/traffic-funnel.png" alt="Conversion funnel from visits to carts and orders">
 
 An interactive e-commerce analytics dashboard with a visit-to-order funnel, channel comparisons, and order reconciliation. The portfolio edition uses synthetic data and includes period filters, source freshness, and CSV export.
 
-[Public source and setup](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo)
+[Run locally](https://github.com/Vavilon-s/Vavilon-s/tree/main/traffic-analytics-demo#run-locally)
 
 ### Alfa Assistant
 
